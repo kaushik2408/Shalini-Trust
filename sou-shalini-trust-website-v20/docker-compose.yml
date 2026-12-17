@@ -1,0 +1,8 @@
+# Start the website with:  docker compose up --build
+# Then open http://localhost:8000
+services:
+  web:
+    build: .
+    ports:
+      - "8000:80"
+    restart: unless-stopped
